@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "BibsbbaunMinecraft.aternos.me",
-    "port": 43782,
+    "ip": "BibsBbaMinecraft.aternos.me",
+    "port": 30097,
     "version": "1.21.11",
     "try-creative": false
   },
